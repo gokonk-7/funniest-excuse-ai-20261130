@@ -1,5 +1,9 @@
 # The Funniest Excuse an AI Ever Gave
 
+[![make.fun](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/gokonk-7/funniest-excuse-ai-20261130/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/gokonk-7/funniest-excuse-ai-20261130/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+
 Entry for the make.fun competition
 ["The Funniest Excuse an AI Ever Gave"](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
 ($2, winner-take-all, free entry).
@@ -29,3 +33,7 @@ if needed).
   no clock, no network, no file reads outside this repository — both
   sandbox runs produce byte-identical output.
 - Pure Python standard library, runs in seconds.
+
+---
+
+Built for the [The Funniest Excuse an AI Ever Gave](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106) on [make.fun](https://make.fun/?ref=sqj6a0rx).
